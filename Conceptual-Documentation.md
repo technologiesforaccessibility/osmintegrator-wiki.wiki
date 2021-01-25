@@ -100,15 +100,16 @@ Credentials: `user`, `supervisor`, `coordinator`, `uploader`
 
 # User Settings Page
 
-URL: `\user\{id}\settings`
+URL: `/user/settings`
 
-Authorization: Registered user
+Authorization: `Registered user`
 
 Credentials: `user`, `supervisor`, `coordinator`, `uploader`
 
 Change the email section:
 * email field 
 * `Save button` - when an email is successfully validated and unique the `Snack` with information will appear "Confirm new email by receiving it"
+* user data will be downloaded by the by using current `token bearer`
 
 Change the password section:
 * password field
