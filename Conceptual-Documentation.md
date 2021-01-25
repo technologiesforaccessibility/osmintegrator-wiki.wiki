@@ -7,7 +7,8 @@ Authorization: `Everyone`
 Credentials: `Not required`
 
 * there is a map view which can be scroll or zoom in and out (just a regular Leaflet component)
-* there is a button `Login` or just an icon. When the button was pressed user is redirected to the `Login Page`.
+* there is a button `Login` or just an icon. When the button was pressed user is redirected to the `Login Page`
+* if the user is logged-in he should be redirected to `Editor Page` (token should be saved as a cookie or something similar)
 
 # Login Page
 
