@@ -26,7 +26,7 @@ Credentials: `Not required`
 * Register button redirects to `Register Page`
 * Forgot Password button redirects to `Forgot Password Page`
 
-# Register
+# (optional) Register
 
 URL: `/register`
 
@@ -40,7 +40,7 @@ Credentials: `Not required`
 * `Register` button validates if username and email are unique and if there were no problems with password. I error the message appears on `Register Page`, if succeed redirect to `Register Email Sent Page`
 * `Back` button redirects to `Login Page`
 
-# Register Email Sent Page
+# (optional) Register Email Sent Page
 
 URL: `/register-email-sent`
 
@@ -63,7 +63,7 @@ Credentials: `Not required`
 * email field - insert unique email address
 * `Send button` - validate if the email is proper and exists in database then sends a confirmation email. If succeed redirects to `Forgot password Email Sent`
 
-# Forgot Password Email Sent
+# (optional) Forgot Password Email Sent
 
 URL: `/forgot-password-email-sent`
 
