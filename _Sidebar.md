@@ -1,3 +1,5 @@
-- [[Home]]
-- [[Conceptual Documentation]]
-  - [[User Flow]]
+[[Home]]
+
+[[Conceptual Documentation]]
+
+  [[User Flow]]
