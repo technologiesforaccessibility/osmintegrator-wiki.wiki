@@ -1,6 +1,7 @@
 # Introduction
 
 Credentials are important to understand user roles in OsmIntegrator application.
+Credentials have been split into the roles and have been described with details below.
 
 # Credentials
 
@@ -12,7 +13,6 @@ Credentials are important to understand user roles in OsmIntegrator application.
 
 ## User
 
-User can do the following things:
 * manipulate user settings
   * change the email address
   * change password
