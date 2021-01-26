@@ -6,7 +6,7 @@ Credentials have been split into the roles and have been described below.
 
 ## Everyone
 
-* register a new account
+* (later) register a new account
 * login to the application
 * reset password
 
@@ -15,7 +15,7 @@ Credentials have been split into the roles and have been described below.
 * manipulate user settings
   * change the email address
   * change password
-  * change user name
+  * (optional) change user name
 * map editor
   * choose an area to edit
   * add and remove the connection between OSM and GTFS stop
