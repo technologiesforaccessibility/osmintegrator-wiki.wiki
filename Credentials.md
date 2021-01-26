@@ -17,18 +17,27 @@ User can do the following things:
   * change the email address
   * change password
   * change user name
-* use map editor
+* map editor
   * choose an area to edit
   * add and remove the connection between OSM and GTFS stop
   * look at the stop and connection details
+  * add a comment to stop or connection
+  * (optional) add, remove and modify OSM and GTFS stop including properties and position
 
 ## Supervisor
 
+* map editor
+  * approve stop or connection modifications on every area
+  * assign an area to the user
+  * push verified data to the OSM server
+* users management
+  * add or remove user
+
 ## Coordinator
 
-The coordinator is able to do the following things:
-* 
+* users management
+  * add supervisor to region
 
 ## Uploader
 
-The uploader is able to upload public transport file to the server.
+* the uploader is able to upload public transport file to the server.
