@@ -1,3 +1,3 @@
-[[User flow]]
-[[Editor flow]]
-[[Supervisor Flow]]
+* [[User flow]]
+* [[Editor flow]]
+* [[Supervisor Flow]]
