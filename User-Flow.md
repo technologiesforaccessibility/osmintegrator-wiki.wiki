@@ -89,7 +89,7 @@ Credentials: `Not required`
 * `Save button` - validates if passwords are with proper length and if they are the same. If succeed redirects to the `Login Page` with `Snack` information that "Password has been changed".
 * `token` should expire after few hours
 
-# Edit page
+# Editor page
 
 URL: `/editor`
 
@@ -117,7 +117,7 @@ Change the password section:
 * confirm password field
 * `Save button` - if passwords contain at least 8 characters and are the same the `Snack` will appear with the information "Password successfully changed`
 
-Change the username section:
+(optional) Change the username section:
 * `username` field
 * `Save button` - if the username is proper and has a unique name it will be changed and `Snack` will be shown with the information "Username properly changed"
 
