@@ -8,16 +8,6 @@
 * [Frontent project](https://github.com/technologiesforaccessibility/osmintegrator-frontend) - get more information about the frontend side of the project (React and JavaScript)
 * [Backend project](https://github.com/technologiesforaccessibility/osmintegrator-backend) - get more information about the backend side of the project (C# .net core)
 
-# Basic information
-
-* elements marked as `to consider` requires the consideration
-* elements marked as `optional` will not be implemented in the first place
-
-# Definitions
-
-* **Region** - these are all stops loaded from one public transport provider. E.g. all ZTM stops are one region. Regions can overlap.
-* **Area** - it's a part of the region, a small rectangular-shape area with public transport and OpenStreetMap stop objects
-
 # Introduction
 
 This is OsmIntegrator Wiki page. You will find here the following information:
@@ -29,6 +19,16 @@ This is OsmIntegrator Wiki page. You will find here the following information:
 ...and a lot more
 
 If you want to read about the high-level idea behind this project go to OSM Wiki [page](https://wiki.openstreetmap.org/w/index.php?title=OsmIntegrator).
+
+# Basic information
+
+* elements marked as `to consider` requires the consideration
+* elements marked as `optional` will not be implemented in the first place
+
+# Definitions
+
+* **Region** - these are all stops loaded from one public transport provider. E.g. all ZTM stops are one region. Regions can overlap.
+* **Area** - it's a part of the region, a small rectangular-shape area with public transport and OpenStreetMap stop objects
 
 # Conceptual documentation
 
