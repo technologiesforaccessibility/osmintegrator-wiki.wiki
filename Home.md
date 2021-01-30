@@ -2,7 +2,7 @@
 
 This is OsmIntegrator (Open Street Map Integrator) Wiki page. 
 
-You will find here the following things:
+You will find here the following information:
 * conceptual documentation 
 * technical details
 * programming code of conduct
