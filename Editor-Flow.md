@@ -19,7 +19,7 @@ The display area is a map where stops are displayed.
 
 ## Display object properties
 
-* when the user selects stop object or connection its properties will appear in a `property grid`
+* when the user selects stop object or connection its properties will appear in a [property grid](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Components#property-grid)
 * (optional) the user is able to modify, add and remove object properties
 
 ## Connection between two points
