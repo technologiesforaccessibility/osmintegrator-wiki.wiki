@@ -45,16 +45,18 @@ There could be some special situations when connecting the points. Comments will
 # Saving changes
 
 (to consider) There are two types of changes in the database:
-
 1. `main changes` - this is a database which contains final data which can be imported to the OSM
   * there is a history for each modification
 1. `local changes` - when the user modifies something on the map it will be automatically saved as a local modification
 
 The flow is as follow:
-1. Data initializationUser modification (local)
+1. Data initialization
+1. User modification (local)
 1. User saved data (saved)
 1. Supervisor checked data (checked)
 1. Supervisor uploaded data (uploaded)
+
+Requirements
 
 * when the user makes any change like adding and removing connection or changing properties, it will be saved on the server just for him
 * (to consider) when the user press `Save` button local changes will be saved to objects table
