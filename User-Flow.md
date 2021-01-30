@@ -1,6 +1,6 @@
 # Information
 
-* elements marked as "Optional" will not be implemented in the first place
+* elements marked as `Optional` will not be implemented in the first place
 * "Snack" is a message bar which appears on a top or a bottom of a page. It usually contains information for a user.
 
 # User Flow
