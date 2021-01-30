@@ -7,6 +7,7 @@
 
 # Flows
 
+* [[Credentials]]
 * [[User flow]]
 * [[Editor flow]]
 * [[Supervisor Flow]]
