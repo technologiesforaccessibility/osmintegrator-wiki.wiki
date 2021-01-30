@@ -12,16 +12,19 @@ Credentials have been split into the roles and have been described below.
 
 ## User
 
-* manipulate user settings
-  * change the email address
-  * change password
-  * (optional) change user name
-* map editor
-  * choose an area to edit
-  * add and remove the connection between OSM and GTFS stop
-  * look at the stop and connection details
-  * add a comment to stop or connection
-  * (optional) add, remove and modify OSM and GTFS stop including properties and position
+* change the email address
+* change password
+* (optional) change user name
+
+## Editor
+
+* choose an area to edit
+* add and remove the connection between OSM and GTFS stop
+* look at the stop and connection details
+* add a comment to stop or connection
+* (optional) add, remove and modify OSM and GTFS stop including properties and position
+
+Read more about `editor` role on [[Editor Flow]] page.
 
 ## Supervisor
 
