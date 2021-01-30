@@ -37,19 +37,7 @@ There could be some special situations when connecting the points. Comments will
 
 ## Saving changes
 
-(to consider) There are two types of changes in the database:
-1. `main changes` - this is a database which contains final data which can be imported to the OSM
-  * there is a history for each modification
-1. `local changes` - when the user modifies something on the map it will be automatically saved as a local modification
-
-The flow is as follow:
-1. **Data initialization** - when the data was uploaded by the [uploader](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#uploader)
-1. **User modification (local)** - when the user made a modification it will be automatically saved. This type of data can be removed.
-1. **User saved data (saved)** - when the user pressed on `Save` button
-1. **Supervisor checked data (checked)** - [supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) needs to accept user modifications
-1. **Supervisor uploaded data (uploaded)** - supervisor is able to push data into the OpenStreetMapServer
-
-### Requirements
+Read more about saving on [[Saving changes]] page.
 
 * when the user makes any change like adding and removing connection or changing properties, it will be saved on the server just for him
 * user is able to see his data before saving them
