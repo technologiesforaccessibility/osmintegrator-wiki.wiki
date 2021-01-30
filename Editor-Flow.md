@@ -1,17 +1,6 @@
-# Information
-
-* "to consider" - we need to think about it
-* "optional" - it's not necessary to implement in the first version
-* area is
-* region is
-* `property grid` is a grid which allows to:
-  * display `key-value` object data as a rows
-  * remove the selected row
-  * add a new row
-
 # Editor Flow
 
-The editor flow is allowed for users with [editor]() role activated.
+The editor flow is allowed for users with [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor) role activated.
 
 ## Choose display area view
 
