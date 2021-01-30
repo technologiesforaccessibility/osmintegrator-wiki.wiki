@@ -15,8 +15,8 @@
 
 # Definitions
 
-* `Region` - these are all stops loaded from one public transport provider. E.g. all ZTM stops are one region. Regions can overlap.
-* `Area` - it's a part of the region, a small rectangular-shape area with public transport and OpenStreetMap stop objects
+* **Region** - these are all stops loaded from one public transport provider. E.g. all ZTM stops are one region. Regions can overlap.
+* **Area** - it's a part of the region, a small rectangular-shape area with public transport and OpenStreetMap stop objects
 
 # Introduction
 
