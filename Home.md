@@ -1,8 +1,17 @@
+**OsmIntegrator** (OpenStreetMap Integrator) is a web application designed to integrate external data with the OpenStreetMap system to increase accessibility for 3rd party applications. The current project is about grabbing data from public transport companies and adding them as a tag to OSM stops.
+
+***
+
+# Links
+
+* [OpenStreetMap project Wiki page](https://wiki.openstreetmap.org/wiki/OsmIntegrator)
+* [Frontent project](https://github.com/technologiesforaccessibility/osmintegrator-frontend)
+* [Backend project](https://github.com/technologiesforaccessibility/osmintegrator-backend)
+
 # Introduction
 
-This is OsmIntegrator (Open Street Map Integrator) Wiki page. 
+This is OsmIntegrator Wiki page. You will find here the following information:
 
-You will find here the following information:
 * conceptual documentation 
 * technical details
 * programming code of conduct
