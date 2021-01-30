@@ -1,6 +1,7 @@
 # Information
 
-* elements marked as "Optional" will not be implemented at the fist place
+* elements marked as "Optional" will not be implemented in the first place
+* "Snack" is a message bar which appears on a top or a bottom of a page. It usually contains information for a user.
 
 # User Flow
 ## Main Page
@@ -12,8 +13,8 @@ Authorization: `Everyone`
 Credentials: `Not required`
 
 * there is a map view which can be scroll or zoom in and out (just a regular Leaflet component)
-* there is a button `Login` or just an icon. When the button was pressed user is redirected to the `Login Page`
-* if the user is logged-in he should be redirected to `Editor Page` (token should be saved as a cookie or something similar)
+* there is a button `Login` or just an icon. When the button was pressed user will be redirected to the `Login Page`
+* if the user is logged-in he will be redirected to `Editor Page` (token will be saved as a cookie or something similar)
 
 ## Login Page
 
@@ -28,7 +29,7 @@ Credentials: `Not required`
 * password field
   * password policy is required - at least 8 characters
 * Login button - returns an error if there were some problems or redirects to `Editor Page` if succeed
-* Register button redirects to `Register Page`
+* (optional) Register button redirects to `Register Page`
 * Forgot Password button redirects to `Forgot Password Page`
 
 ## (optional) Register
@@ -42,20 +43,8 @@ Credentials: `Not required`
 * username - unique user name with at least 8 characters
 * email - unique email address, validated by regex
 * password - at least 8 characters password with stars hiding inserted characters
-* `Register` button validates if username and email are unique and if there were no problems with password. I error the message appears on `Register Page`, if succeed redirect to `Register Email Sent Page`
+* `Register` button validates if username and email are unique and if there were no problems with password. If an error appears the message will be displayed on the `Register Page`, if succeed the snack message "User successfully registered. Receive an email to confirm registration." appears.
 * `Back` button redirects to `Login Page`
-
-## (optional) Register Email Sent Page
-
-URL: `/register-email-sent`
-
-Authorization: `Everyone`
-
-Credentials: `Not required`
-
-* this page is displayed just for few seconds then redirects to the `Login Page`
-* the following message appears "Receive an email to confirm registration"
-* `Back to the login page` button redirects to `Login Page`
 
 ## Forgot Password Page
 
@@ -66,18 +55,7 @@ Authorization: `Everyone`
 Credentials: `Not required`
 
 * email field - insert unique email address
-* `Send button` - validate if the email is proper and exists in database then sends a confirmation email. If succeed redirects to `Forgot password Email Sent`
-
-## (optional) Forgot Password Email Sent
-
-URL: `/forgot-password-email-sent`
-
-Authorization: `Everyone`
-
-Credentials: `Not required`
-
-* there is information that user should "Receive an email to reset password"
-* `Back to the login page` button redirects to the `Login Page`
+* `Send button` - validate if the email is proper and exists in database then sends a confirmation email. If succeed the snack with message "Receive an email to reset password" appears.
 
 ## Reset Password Page
 
@@ -104,7 +82,7 @@ Credentials: `user`, `supervisor`, `coordinator`, `uploader`
 
 * User icon in the right upper corner. When the user clicks on that icon he will be redirected to `User Settings Page`
 
-## User Settings Page
+## (optional) User Settings Page
 
 URL: `/user/settings`
 
@@ -112,12 +90,11 @@ Authorization: `Registered user`
 
 Credentials: `user`, `supervisor`, `coordinator`, `uploader`
 
-Change the email section:
+(optional) Change the email section:
 * email field 
-* `Save button` - when an email is successfully validated and unique the `Snack` with information will appear "Confirm new email by receiving it"
-* user data will be downloaded by the by using current `token bearer`
+* `Save button` - when an email is successfully validated and unique. The `Snack` with the following information will be presented "Confirm new email by receiving it"
 
-Change the password section:
+(optional) Change the password section:
 * password field
 * confirm password field
 * `Save button` - if passwords contain at least 8 characters and are the same the `Snack` will appear with the information "Password successfully changed`
@@ -126,7 +103,7 @@ Change the password section:
 * `username` field
 * `Save button` - if the username is proper and has a unique name it will be changed and `Snack` will be shown with the information "Username properly changed"
 
-## Email Changed Page
+## (optional) Email Changed Page
 
 Redirect from an email
 
