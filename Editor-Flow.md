@@ -11,6 +11,8 @@
 
 # Editor Flow
 
+The editor flow is allowed for users with [editor]() role activated.
+
 ## Choose display area view
 
 * when the user press the `Choose area` button the area list will be displayed
@@ -65,7 +67,7 @@ The flow is as follow:
   * there is a list with modifications: added or removed connection, added, removed or modified property, added or removed comment
   * user is able to click on the modification. The map will be centred on the modified object and the object will be selected.
 * (to consider) when the user press `Save` button local changes will be saved to objects table
-* (to consider) when the user press on `Remove saved data` button, his data will be removed
+* (to consider) when the user press on the `Remove changes` button, his data will be removed
 * (optional) the user is able to press on `Undo` or `Redo` button to undo or redo changes
 * the user is obligated to add a comment when saving data
 * conflicts will be solved on the [supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) level
@@ -74,4 +76,4 @@ The flow is as follow:
 ## (optional) Manipulate objects
 
 * user is able to add or remove OSM or GTFS object on the map
-* user is able to move OSM or GTFS object to new location
+* user is able to move OSM or GTFS object to the new location
