@@ -1,6 +1,6 @@
 * [[Home]]
-* [[Credentials]]
 * [[Conceptual Documentation]]
+  * [[Credentials]]
   * [[User Flow]]
   * [[Editor Flow]]
   * [[Supervisor Flow]]
