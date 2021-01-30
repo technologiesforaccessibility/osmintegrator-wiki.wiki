@@ -90,16 +90,16 @@ Authorization: `Registered user`
 
 Credentials: `user`, `supervisor`, `coordinator`, `uploader`
 
-(optional) Change the email section:
+### (optional) Change the email section:
 * email field 
 * `Save button` - when an email is successfully validated and unique. The `Snack` with the following information will be presented "Confirm new email by receiving it"
 
-(optional) Change the password section:
+### (optional) Change the password section:
 * password field
 * confirm password field
 * `Save button` - if passwords contain at least 8 characters and are the same the `Snack` will appear with the information "Password successfully changed`
 
-(optional) Change the username section:
+### (optional) Change the username section:
 * `username` field
 * `Save button` - if the username is proper and has a unique name it will be changed and `Snack` will be shown with the information "Username properly changed"
 
