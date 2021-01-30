@@ -16,8 +16,8 @@ We strongly advise reading `Basic information` and `Definition` section before r
 # Architecture
 
 * [[Credentials]]
-* [[Saving data]]
-* [[Componenets]]
+* [[Saving changes]]
+* [[Components]]
 
 # Flows
 
