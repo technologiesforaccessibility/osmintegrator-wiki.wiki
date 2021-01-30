@@ -69,6 +69,7 @@ The flow is as follow:
 * (optional) the user is able to press on `Undo` or `Redo` button to undo or redo changes
 * the user is obligated to add a comment when saving data
 * conflicts will be solved on the [supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) level
+* supervisor is informed by the email that he can verify modified data
 
 ## (optional) Manipulate objects
 
