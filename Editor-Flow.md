@@ -53,10 +53,10 @@ There could be some special situations when connecting the points. Comments will
 
 The flow is as follow:
 1. **Data initialization** - when the data was uploaded by the [uploader](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#uploader)
-1. User modification (local) - when the user made a modification it will be automatically saved. This type of data can be removed.
-1. User saved data (saved) - when the user pressed on `Save` button
-1. Supervisor checked data (checked) - [supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) needs to accept user modifications
-1. Supervisor uploaded data (uploaded) - supervisor is able to push data into the OpenStreetMapServer
+1. **User modification (local)** - when the user made a modification it will be automatically saved. This type of data can be removed.
+1. **User saved data (saved)** - when the user pressed on `Save` button
+1. **Supervisor checked data (checked)** - [supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) needs to accept user modifications
+1. **Supervisor uploaded data (uploaded)** - supervisor is able to push data into the OpenStreetMapServer
 
 ### Requirements
 
