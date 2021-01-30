@@ -20,16 +20,6 @@ This is OsmIntegrator Wiki page. You will find here the following information:
 
 If you want to read about the high-level idea behind this project go to OSM Wiki [page](https://wiki.openstreetmap.org/w/index.php?title=OsmIntegrator).
 
-# Basic information
-
-* elements marked as `to consider` requires the consideration
-* elements marked as `optional` will not be implemented in the first place
-
-# Definitions
-
-* **Region** - these are all stops loaded from one public transport provider. E.g. all ZTM stops are one region. Regions can overlap.
-* **Area** - it's a part of the region, a small rectangular-shape area with public transport and OpenStreetMap stop objects
-
 # Conceptual documentation
 
 The project requirements changes very often thus there were no possibility to create static documentation and waterfall-style plan. The way we go become more clear with each step we do. The documentation is being created during implementing new solutions and after solving current problems. You can find the latest version of the documentation on a page called [[Documentation|Conceptual Documentation]].
