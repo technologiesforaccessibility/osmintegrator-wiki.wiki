@@ -8,6 +8,11 @@
 * [Frontent project](https://github.com/technologiesforaccessibility/osmintegrator-frontend) - get more information about the frontend side of the project (React and JavaScript)
 * [Backend project](https://github.com/technologiesforaccessibility/osmintegrator-backend) - get more information about the backend side of the project (C# .net core)
 
+# Basic information
+
+* elements marked as `to consider` requires the consideration
+* elements marked as `optional` will not be implemented in the first place
+
 # Introduction
 
 This is OsmIntegrator Wiki page. You will find here the following information:
