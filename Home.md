@@ -22,7 +22,7 @@ If you want to read about the high-level idea behind this project go to OSM Wiki
 
 # Conceptual documentation
 
-The project requirements changes very often thus there were no possibility to create static documentation and waterfall-style plan. The way we go become more clear with each step we do. The documentation is being created during implementing new solutions and after solving current problems. You can find the latest version of the documentation on a page called [[Documentation|Conceptual Documentation]].
+The project requirements changes very often thus there were no possibility to create static documentation and waterfall-style plan. The way we go become more clear with each step we do. The documentation is being created during implementing new solutions and after solving current problems. You can find the latest version of the documentation on a page called [[Documentation]].
 
 # Technical details
 
