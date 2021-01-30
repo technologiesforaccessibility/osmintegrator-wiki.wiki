@@ -4,9 +4,9 @@
 
 # Links
 
-* [OpenStreetMap project Wiki page](https://wiki.openstreetmap.org/wiki/OsmIntegrator)
-* [Frontent project](https://github.com/technologiesforaccessibility/osmintegrator-frontend)
-* [Backend project](https://github.com/technologiesforaccessibility/osmintegrator-backend)
+* [OpenStreetMap project Wiki page](https://wiki.openstreetmap.org/wiki/OsmIntegrator) - read more about basic of the project on OpenStreetMap Wiki
+* [Frontent project](https://github.com/technologiesforaccessibility/osmintegrator-frontend) - get more information about the frontend side of the project (React and JavaScript)
+* [Backend project](https://github.com/technologiesforaccessibility/osmintegrator-backend) - get more information about the backend side of the project (C# .net core)
 
 # Introduction
 
