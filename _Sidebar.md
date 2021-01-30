@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Conceptual Documentation]]
+* [[Documentation]]
   * [[Credentials]]
   * [[User Flow]]
   * [[Editor Flow]]
