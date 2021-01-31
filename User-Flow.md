@@ -70,7 +70,7 @@ Credentials: `Not required`
 
 ## Editor page
 
-URL: `/editor`
+URL: `/Editor`
 
 Authorization: `Registered user`
 
