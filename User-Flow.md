@@ -14,7 +14,7 @@ Credentials: `Not required`
 
 ## Login Page
 
-URL: `/login`
+URL: `/Account/Login`
 
 Authorization: `Everyone`
 
@@ -30,7 +30,7 @@ Credentials: `Not required`
 
 ## (optional) Register
 
-URL: `/register`
+URL: `/Account/Register`
 
 Authorization: `Everyone`
 
@@ -44,7 +44,7 @@ Credentials: `Not required`
 
 ## Forgot Password Page
 
-URL: `/forgot-password`
+URL: `/Account/ForgotPassword`
 
 Authorization: `Everyone`
 
@@ -57,7 +57,7 @@ Credentials: `Not required`
 
 Redirect from email
 
-URL: `/reset-password` + `token` and `email`
+URL: `/Account/ResetPassword` + `token` and `email`
 
 Authorization: `Everyone`
 
@@ -77,6 +77,7 @@ Authorization: `Registered user`
 Credentials: `user`
 
 * User icon in the right upper corner. When the user clicks on that icon he will be redirected to `User Settings Page`
+* More options are available for users with [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor) role. For more information go to [[Editor Flow]] page.
 
 ## (optional) User Settings Page
 
@@ -111,5 +112,3 @@ Credentials: `Not required`
 
 * this page will send `token` and `email` by GET method and will confirm new email
 * token will expire after few hours
-
-
