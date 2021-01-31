@@ -12,3 +12,4 @@
   * Knowledge
     * [[Tile maps]]
     * [[Overpass API]]
+    * [[Upload to OSM]]
