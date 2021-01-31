@@ -74,7 +74,7 @@ URL: `/editor`
 
 Authorization: `Registered user`
 
-Credentials: `user`, `supervisor`, `coordinator`, `uploader`
+Credentials: `user`
 
 * User icon in the right upper corner. When the user clicks on that icon he will be redirected to `User Settings Page`
 
@@ -84,7 +84,7 @@ URL: `/user/settings`
 
 Authorization: `Registered user`
 
-Credentials: `user`, `supervisor`, `coordinator`, `uploader`
+Credentials: `user`
 
 ### (optional) Change the email section:
 * email field 
