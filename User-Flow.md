@@ -8,9 +8,9 @@ Authorization: `Everyone`
 
 Credentials: `Not required`
 
-* there is a map view which can be scroll or zoom in and out (just a regular Leaflet component)
-* there is a button `Login` or just an icon. When the button was pressed user will be redirected to the `Login Page`
-* if the user is logged-in he will be redirected to `Editor Page` (token will be saved as a cookie or something similar)
+* There is a map view which can be scroll or zoom in and out (just a regular Leaflet component)
+* There is a button `Login` or just an icon. When the button was pressed user will be redirected to the `Login Page`
+* If the user is logged-in he will be redirected to `Editor Page` (token will be saved as a cookie or something similar)
 
 ## Login Page
 
@@ -20,10 +20,10 @@ Authorization: `Everyone`
 
 Credentials: `Not required`
 
-* email field
-  * regex validation
-* password field
-  * password policy is required - at least 8 characters
+* Email field
+  * Regex validation
+* Password field
+  * Password policy is required - at least 8 characters
 * Login button - returns an error if there were some problems or redirects to `Editor Page` if succeed
 * (optional) Register button redirects to `Register Page`
 * Forgot Password button redirects to `Forgot Password Page`
@@ -36,9 +36,9 @@ Authorization: `Everyone`
 
 Credentials: `Not required`
 
-* username - unique user name with at least 8 characters
-* email - unique email address, validated by regex
-* password - at least 8 characters password with stars hiding inserted characters
+* Username - unique user name with at least 8 characters
+* Email - unique email address, validated by regex
+* Password - at least 8 characters password with stars hiding inserted characters
 * `Register` button validates if username and email are unique and if there were no problems with password. If an error appears the message will be displayed on the `Register Page`, if succeed the snack message "User successfully registered. Receive an email to confirm registration." appears.
 * `Back` button redirects to `Login Page`
 
@@ -50,7 +50,7 @@ Authorization: `Everyone`
 
 Credentials: `Not required`
 
-* email field - insert unique email address
+* Email field - insert unique email address
 * `Send button` - validate if the email is proper and exists in database then sends a confirmation email. If succeed the snack with message "Receive an email to reset password" appears.
 
 ## Reset Password Page
@@ -81,34 +81,34 @@ Credentials: `user`
 
 ## (optional) User Settings Page
 
-URL: `/user/settings`
+URL: `/Account/Settings`
 
 Authorization: `Registered user`
 
 Credentials: `user`
 
 ### (optional) Change the email section:
-* email field 
+* Email field 
 * `Save button` - when an email is successfully validated and unique. The `Snack` with the following information will be presented "Confirm new email by receiving it"
 
 ### (optional) Change the password section:
-* password field
-* confirm password field
+* Password field
+* Confirm password field
 * `Save button` - if passwords contain at least 8 characters and are the same the `Snack` will appear with the information "Password successfully changed`
 
 ### (optional) Change the username section:
-* `username` field
+* `Username` field
 * `Save button` - if the username is proper and has a unique name it will be changed and `Snack` will be shown with the information "Username properly changed"
 
 ## (optional) Email Changed Page
 
 Redirect from an email
 
-URL: `/email-changed` + `token` and `email`
+URL: `/Account/EmailChanged` + `token` and `email`
 
 Authorization: `Everyone`
 
 Credentials: `Not required`
 
-* this page will send `token` and `email` by GET method and will confirm new email
-* token will expire after few hours
+* This page will send `token` and `email` by GET method and will confirm new email
+* Token will expire after few hours
