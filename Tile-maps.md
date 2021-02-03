@@ -102,12 +102,12 @@ and add information to the `Stops` table as follow:
 `Table: Stops`
 | Id | Name | Number | Lat | Lon | TileId |
 | --- | --- | --- | --- | --- | --- |
-| 11| Ligota Akademiki | 1 | 50,2180732433988 | 18,958726041019 | 1 |
-| 12 | Ligota Akademiki | 2 | 50,2176742 | 18,9576626 | 1 |
-| 13 | Katowice Piotra Skargi | 4 | 50,2621266039114 | 19,0180809795856 | 2 |
-| 14 | Katowice Piotra Skargi | 3 | 50,2620367978516 | 19,01830393821 | 2 |
-| 15 | Katowice Piotra Skargi | 2 | 50,2618824767807 | 19,01864759624 | 2 |
-| 16 | Katowice Piotra Skargi | 1 | 50,2616400630889 | 19,0192142128944 | 2 |
+| 11| Ligota Akademiki | 1 | 50,2180732433988 | 18,958726041019 | **1** |
+| 12 | Ligota Akademiki | 2 | 50,2176742 | 18,9576626 | **1** |
+| 13 | Katowice Piotra Skargi | 4 | 50,2621266039114 | 19,0180809795856 | **2** |
+| 14 | Katowice Piotra Skargi | 3 | 50,2620367978516 | 19,01830393821 | **2** |
+| 15 | Katowice Piotra Skargi | 2 | 50,2618824767807 | 19,01864759624 | **2** |
+| 16 | Katowice Piotra Skargi | 1 | 50,2616400630889 | 19,0192142128944 | **2** |
 
 ## How to get a tile GPS coordinates
 
@@ -141,8 +141,48 @@ That means that our tiles have positions printed above. This also means that we 
 `Table: Tiles`
 | Id | TileX | TileY | Lat | Lon |
 | --- | --- | --- | --- | --- |
-| 1 | 36219 | 22164 | 50.21909462044747 | 18.9569091796875 |
-| 2 | 36230 | 22151 | 50.264765411875544 | 19.017333984375 |
+| 1 | 36219 | 22164 | **50.21909462044747** | **18.9569091796875** |
+| 2 | 36230 | 22151 | **50.264765411875544** | **19.017333984375** |
+
+## How to calculate a with and height of the tile in GPS coordinates?
+
+This is the place for improvement. The only way I know now is to calculate them by using coordinates of adjacent tiles.
+
+So when we have a tile on `X, Y` position `1,1`, we need to get `Lat, Lon` for tile on position `2,2`. So the pattern is as follow, if we want to get a GPS position for tile with coordinates `X, Y`, we need to find a GPS position for the tile with coordinates `X+1, Y+1`.
+
+I'm not sure if it'll be working for all of the tiles.
+
+<img width="500" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/106813359-2b604880-6671-11eb-9f27-fcc0fbe1a544.png">
+
+```python
+print(num2deg(36230, 22151, 16)) # X, Y
+print(num2deg(36231, 22150, 16)) # X+1, Y-1 (I don't know why there have to be "-1")
+```
+
+Output:
+
+```python
+(50.264765411875544, 19.017333984375)
+(50.26827673727529, 19.0228271484375)
+```
+
+To check the selected stops in this tile go to the https://overpass-turbo.eu/ page and insert following query:
+
+```
+node(50.264765411875544, 19.017333984375, 50.26827673727529, 19.0228271484375)["public_transport"="stop_position"];
+out meta;
+```
+
+You should be able to see all stops in the selected tile.
+More about Overpass API can be found at [this](https://wiki.openstreetmap.org/wiki/Overpass_API/Language_Guide) link.
+
+We can see on this image that we can find the size of the tile by substracting GPS coordinates.
+
+## How to download stops from the OSM for specific tile?
+
+When we have coordinates of the left upper and bottom right corner, we are able to use Overpass API to get objects situated in the specific area.
+
+
 
 # Links
 
