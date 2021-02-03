@@ -64,12 +64,14 @@ So at zoom equals to 16 we have the following results for our stops:
 
 Output:
 
-  (36219, 22164) # Ligota Akademiki 1
-  (36219, 22164) # Ligota Akademiki 2
-  (36230, 22151) # Katowice Piotra Skargi 4
-  (36230, 22151) # Katowice Piotra Skargi 3
-  (36230, 22151) # Katowice Piotra Skargi 2
-  (36230, 22151) # Katowice Piotra Skargi 1
+```python
+(36219, 22164) # Ligota Akademiki 1
+(36219, 22164) # Ligota Akademiki 2
+(36230, 22151) # Katowice Piotra Skargi 4
+(36230, 22151) # Katowice Piotra Skargi 3
+(36230, 22151) # Katowice Piotra Skargi 2
+(36230, 22151) # Katowice Piotra Skargi 1
+```
 
 # Links
 
