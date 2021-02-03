@@ -132,8 +132,8 @@ print(num2deg(36230, 22151, 16))
 Output:
 
 ```python
-(50.21909462044747, 18.9569091796875)
-(50.264765411875544, 19.017333984375)
+(50.21909462044747, 18.9569091796875) # Tile with Ligota Akademiki stops
+(50.264765411875544, 19.017333984375) # Tile with Piotra Skargi stops
 ```
 
 That means that our tiles have positions printed above. This also means that we can upgrade our `Tiles` table with those positions to not calculating it in runtime, but it's not necessary.
