@@ -29,6 +29,7 @@ The process of dividing world to the tails has been described in this chapter. T
 
 Stops have been uploaded to the database from the GTFS file and are organized in a similar way as below:
 
+`Table: Stops`
 | Id | Name | Number | Lat | Lon |
 | --- | --- | --- | --- | --- |
 | 11| Ligota Akademiki | 1 | 50,2180732433988 | 18,958726041019 |
@@ -41,9 +42,17 @@ Stops have been uploaded to the database from the GTFS file and are organized in
 There is no information about the stop's belonging tile at this point.
 This is the way how we can obtain the value:
 
+### How does the tile X, Y coordinates works?
+
+You can find it at [this](https://developers.google.com/maps/documentation/javascript/coordinates) link. It's very simple:
+
+<img width="500" alt="Tiles concept" src="https://developers.google.com/maps/documentation/images/tileCoordinates.png">
+
+The image has been taken from https://developers.google.com/ and used as an example.
+
 ### Assing tile to the stop
 
-We can find a tile X, Y identifier for the stop by using the following python code:
+We can find a tile X, Y coordinates for the stop by using the following `python` code or any other placed on [this](https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames#C.23) site:
 
 ```python
 def deg2num(lat_deg, lon_deg, zoom):
@@ -77,7 +86,63 @@ Output:
 (36230, 22151) # Katowice Piotra Skargi 1
 ```
 
-Now we know what is the tile identifier for each stop. It looks that `Ligota Akademiki 1 and 2` are situated on tile with coordinates `X: 36219, Y:22164` and all Katowice Piotra Skargi stops are situated on tile with coordinates `X:36230, Y:22151`.
+Now we know what is the tile identifier for each stop. It looks that `Ligota Akademiki 1 and 2` stops are situated on tile with coordinates `X: 36219, Y:22164` and all `Katowice Piotra Skargi` stops are situated on tile with coordinates `X:36230, Y:22151`.
+
+This is how we can find tile coordinates.
+We can now create a relational table with the tile X and Y coordinates.
+
+`Table: Tiles`
+| Id | TileX | TileY |
+| --- | --- | --- |
+| 1 | 36219 | 22164 |
+| 2 | 36230 | 22151 |
+
+and add information to the `Stops` table as follow:
+
+`Table: Stops`
+| Id | Name | Number | Lat | Lon | TileId |
+| --- | --- | --- | --- | --- | --- |
+| 11| Ligota Akademiki | 1 | 50,2180732433988 | 18,958726041019 | 1 |
+| 12 | Ligota Akademiki | 2 | 50,2176742 | 18,9576626 | 1 |
+| 13 | Katowice Piotra Skargi | 4 | 50,2621266039114 | 19,0180809795856 | 2 |
+| 14 | Katowice Piotra Skargi | 3 | 50,2620367978516 | 19,01830393821 | 2 |
+| 15 | Katowice Piotra Skargi | 2 | 50,2618824767807 | 19,01864759624 | 2 |
+| 16 | Katowice Piotra Skargi | 1 | 50,2616400630889 | 19,0192142128944 | 2 |
+
+## How to get a tile GPS coordinates
+
+To get tile's Lat and Lon you need to use this `python` code below or any other presented on [that](https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames#C.23) page:
+
+```python
+def num2deg(x_tile, y_tile, zoom):
+    n = 2.0 ** zoom
+    lon_deg = x_tile / n * 360.0 - 180.0
+    lat_rad = math.atan(math.sinh(math.pi * (1 - 2 * y_tile / n)))
+    lat_deg = math.degrees(lat_rad)
+    return lat_deg, lon_deg
+```
+
+So when we calculate a GPS position for our tile X, Y coordinates we'll receive the following results:
+
+```python
+print(num2deg(36219, 22164, 16))
+print(num2deg(36230, 22151, 16))
+```
+
+Output:
+
+```python
+(50.21909462044747, 18.9569091796875)
+(50.264765411875544, 19.017333984375)
+```
+
+That means that our tiles have positions printed above. This also means that we can upgrade our `Tiles` table with those positions to not calculating it in runtime, but it's not necessary.
+
+`Table: Tiles`
+| Id | TileX | TileY | Lat | Lon |
+| --- | --- | --- | --- | --- |
+| 1 | 36219 | 22164 | 50.21909462044747 | 18.9569091796875 |
+| 2 | 36230 | 22151 | 50.264765411875544 | 19.017333984375 |
 
 # Links
 
