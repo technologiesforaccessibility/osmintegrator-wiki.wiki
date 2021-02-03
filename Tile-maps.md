@@ -166,6 +166,10 @@ Output:
 (50.26827673727529, 19.0228271484375)
 ```
 
+## How to download stops from the OSM for specific tile?
+
+When we have coordinates of the left upper and bottom right corner, we are able to use Overpass API to get objects situated in the specific area.
+
 To check the selected stops in this tile go to the https://overpass-turbo.eu/ page and insert following query:
 
 ```
@@ -177,12 +181,6 @@ You should be able to see all stops in the selected tile.
 More about Overpass API can be found at [this](https://wiki.openstreetmap.org/wiki/Overpass_API/Language_Guide) link.
 
 We can see on this image that we can find the size of the tile by substracting GPS coordinates.
-
-## How to download stops from the OSM for specific tile?
-
-When we have coordinates of the left upper and bottom right corner, we are able to use Overpass API to get objects situated in the specific area.
-
-
 
 # Links
 
