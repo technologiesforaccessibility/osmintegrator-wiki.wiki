@@ -45,22 +45,25 @@ This is the way how we can obtain the value:
 
 We can find a tile X, Y identifier for the stop by using the following python code:
 
-  def deg2num(lat_deg, lon_deg, zoom):
-      lat_rad = math.radians(lat_deg)
-      n = 2.0 ** zoom
-      x_tile = int((lon_deg + 180.0) / 360.0 * n)
-      y_tile = int((1.0 - math.asinh(math.tan(lat_rad)) / math.pi) / 2.0 * n)
-      return x_tile, y_tile
+```python
+def deg2num(lat_deg, lon_deg, zoom):
+    lat_rad = math.radians(lat_deg)
+    n = 2.0 ** zoom
+    x_tile = int((lon_deg + 180.0) / 360.0 * n)
+    y_tile = int((1.0 - math.asinh(math.tan(lat_rad)) / math.pi) / 2.0 * n)
+    return x_tile, y_tile
+```
 
 So at zoom equals to 16 we have the following results for our stops:
 
-  print(deg2num(50.2180732433988, 18.958726041019, 16)) # Ligota Akademiki 1
-  print(deg2num(50.2176742, 18.9576626, 16)) # Ligota Akademiki 2
-  print(deg2num(50.2621266039114, 19.0180809795856, 16)) #  Katowice Piotra Skargi 4
-  print(deg2num(50.2620367978516, 19.01830393821, 16)) #  Katowice Piotra Skargi 3
-  print(deg2num(50.2618824767807, 19.01864759624, 16)) #  Katowice Piotra Skargi 2
-  print(deg2num(50.2616400630889, 19.0192142128944, 16)) #  Katowice Piotra Skargi 1
-
+```python
+print(deg2num(50.2180732433988, 18.958726041019, 16)) # Ligota Akademiki 1
+print(deg2num(50.2176742, 18.9576626, 16)) # Ligota Akademiki 2
+print(deg2num(50.2621266039114, 19.0180809795856, 16)) #  Katowice Piotra Skargi 4
+print(deg2num(50.2620367978516, 19.01830393821, 16)) #  Katowice Piotra Skargi 3
+print(deg2num(50.2618824767807, 19.01864759624, 16)) #  Katowice Piotra Skargi 2
+print(deg2num(50.2616400630889, 19.0192142128944, 16)) #  Katowice Piotra Skargi 1
+```
 
 Output:
 
