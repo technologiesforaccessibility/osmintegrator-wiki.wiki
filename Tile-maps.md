@@ -54,6 +54,7 @@ def deg2num(lat_deg, lon_deg, zoom):
     return x_tile, y_tile
 ```
 
+The function below takes stop coordinates and find a tile X, Y coordinates.
 So at zoom equals to 16 we have the following results for our stops:
 
 ```python
@@ -75,6 +76,8 @@ Output:
 (36230, 22151) # Katowice Piotra Skargi 2
 (36230, 22151) # Katowice Piotra Skargi 1
 ```
+
+Now we know what is the tile identifier for each stop. It looks that `Ligota Akademiki 1 and 2` are situated on tile with coordinates `X: 36219, Y:22164` and all Katowice Piotra Skargi stops are situated on tile with coordinates `X:36230, Y:22151`.
 
 # Links
 
