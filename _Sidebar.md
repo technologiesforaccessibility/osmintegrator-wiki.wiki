@@ -10,6 +10,7 @@
     * [[Coordinator Flow]]
     * [[Uploader Flow]]
   * Knowledge
+    * [[Basics]]
     * [[Tile maps]]
     * [[Overpass API]]
     * [[Upload to OSM]]
