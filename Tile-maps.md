@@ -148,7 +148,7 @@ That means that our tiles have positions printed above. This also means that we 
 
 So when we have a tile on `X, Y` position `1,1`, we need to get `Lat, Lon` for tile on position `2,2`. So the pattern is as follows, if we want to get a GPS position for tile with coordinates `X, Y`, we need to find a GPS position for the tile with coordinates `X+1, Y+1`.
 
-<img width="570" src=https://user-images.githubusercontent.com/8320198/107819668-d364c880-6d79-11eb-938d-09558c4c2086.png"/>
+<img width="570" src="https://user-images.githubusercontent.com/8320198/107819668-d364c880-6d79-11eb-938d-09558c4c2086.png"/>
 
 ```python
 print(num2deg(36230, 22151, 16)) # X, Y
