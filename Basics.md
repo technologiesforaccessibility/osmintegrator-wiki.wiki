@@ -8,6 +8,7 @@ You should read it before staring
 Latitude is about measuring the vertical position of the object on earth and the longitude horizontal position. 
 
 <img width="600" src="https://user-images.githubusercontent.com/8320198/107818430-df4f8b00-6d77-11eb-8003-5b7f7342b222.png">
+
 Image is from [this](https://en.wikipedia.org/wiki/Geographic_coordinate_system) wiki page.
 
 Read more about Geographics Coordinate System in [this](https://en.wikipedia.org/wiki/Geographic_coordinate_system) article.
