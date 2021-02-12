@@ -50,6 +50,10 @@ You can find it at [this](https://developers.google.com/maps/documentation/javas
 
 The image has been taken from https://developers.google.com/ and used as an example.
 
+You can see on this image `X, Y` coordinates with corresponding Latitude and Longitude position.
+
+<img width="570" src="https://user-images.githubusercontent.com/8320198/107819668-d364c880-6d79-11eb-938d-09558c4c2086.png"/>
+
 ### Assing tile to the stop
 
 We can find a tile X, Y coordinates for the stop by using the following `python` code or any other placed on [this](https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames#C.23) site:
@@ -146,9 +150,7 @@ That means that our tiles have positions printed above. This also means that we 
 
 ## How to calculate the tile bounding box?
 
-So when we have a tile on `X, Y` position `1,1`, we need to get `Lat, Lon` for tile on position `2,2`. So the pattern is as follows: if we want to get a GPS position for tile with coordinates `X, Y`, we need to find a GPS position for the tile with coordinates `X+1, Y+1`. Remembert that `latitude` is responsible for `Y` coordinate.
-
-<img width="570" src="https://user-images.githubusercontent.com/8320198/107819668-d364c880-6d79-11eb-938d-09558c4c2086.png"/>
+So when we have a tile on `X, Y` position `1,1`, we need to get `Lat, Lon` for tile on position `2,2`. So the pattern is as follows: if we want to get a GPS position for tile with coordinates `X, Y`, we need to find a GPS position for the tile with coordinates `X+1, Y+1`. Remember that `latitude` is responsible for the `Y` coordinate.
 
 ```python
 print(num2deg(36230, 22151, 16)) # X, Y
