@@ -186,6 +186,8 @@ More about Overpass API can be found at [this](https://wiki.openstreetmap.org/wi
 
 We can see on this image that we were able to find our stops.
 
+<img width="658" alt="KatowicePiotraSkargi" src="https://user-images.githubusercontent.com/8320198/107829973-25621a00-6d8b-11eb-9e46-d948292f5f55.png">
+
 # Links
 
 * Quad Tiles: https://wiki.openstreetmap.org/wiki/QuadTiles
