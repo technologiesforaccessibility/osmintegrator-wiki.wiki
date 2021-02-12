@@ -144,15 +144,11 @@ That means that our tiles have positions printed above. This also means that we 
 | 1 | 36219 | 22164 | **50.21909462044747** | **18.9569091796875** |
 | 2 | 36230 | 22151 | **50.264765411875544** | **19.017333984375** |
 
-## How to calculate a with and height of the tile in GPS coordinates?
+## How to calculate the tile bounding box?
 
-This is the place for improvement. The only way I know now is to calculate them by using coordinates of adjacent tiles.
+So when we have a tile on `X, Y` position `1,1`, we need to get `Lat, Lon` for tile on position `2,2`. So the pattern is as follows, if we want to get a GPS position for tile with coordinates `X, Y`, we need to find a GPS position for the tile with coordinates `X+1, Y+1`.
 
-So when we have a tile on `X, Y` position `1,1`, we need to get `Lat, Lon` for tile on position `2,2`. So the pattern is as follow, if we want to get a GPS position for tile with coordinates `X, Y`, we need to find a GPS position for the tile with coordinates `X+1, Y+1`.
-
-I'm not sure if it'll be working for all of the tiles.
-
-<img width="500" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/106813359-2b604880-6671-11eb-9f27-fcc0fbe1a544.png">
+<img width="570" src=https://user-images.githubusercontent.com/8320198/107819668-d364c880-6d79-11eb-938d-09558c4c2086.png"/>
 
 ```python
 print(num2deg(36230, 22151, 16)) # X, Y
