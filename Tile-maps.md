@@ -14,7 +14,7 @@ The process of dividing world to the tails has been described in this chapter. T
 * Each tile has information how many GTFS (ZTM) and OSM stops belongs to that tile
 * (optional) There is information, how many editors are assigned to the tile (green icon and number)
 
-<img width="651" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/106808754-154f8980-666b-11eb-94ac-984c4dcb08e6.png">
+<img width="570" src="https://user-images.githubusercontent.com/8320198/107819115-ee830880-6d78-11eb-9a4e-b3c8624a389b.png">
 
 1. [Supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) is able to assign a tile to the [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor) by using the map.
 1. Editor is able to open and edit a tile assigned to him by the supervisor:
