@@ -1,6 +1,8 @@
 # Introduction
 
-The process of dividing world to the tails has been described in this chapter. This is a conceptual phase so it's highly possible that it'll be modified in the future.
+The process of dividing the world into the tails has been described in this chapter. This is a conceptual phase so it's highly possible that it'll be modified in the future.
+
+Make sure that you understand the [[Basic knowledge]] before reading this article.
 
 # Concept
 
