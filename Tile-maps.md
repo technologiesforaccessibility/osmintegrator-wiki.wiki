@@ -146,37 +146,43 @@ That means that our tiles have positions printed above. This also means that we 
 
 ## How to calculate the tile bounding box?
 
-So when we have a tile on `X, Y` position `1,1`, we need to get `Lat, Lon` for tile on position `2,2`. So the pattern is as follows, if we want to get a GPS position for tile with coordinates `X, Y`, we need to find a GPS position for the tile with coordinates `X+1, Y+1`.
+So when we have a tile on `X, Y` position `1,1`, we need to get `Lat, Lon` for tile on position `2,2`. So the pattern is as follows: if we want to get a GPS position for tile with coordinates `X, Y`, we need to find a GPS position for the tile with coordinates `X+1, Y+1`. Remembert that `latitude` is responsible for `Y` coordinate.
 
 <img width="570" src="https://user-images.githubusercontent.com/8320198/107819668-d364c880-6d79-11eb-938d-09558c4c2086.png"/>
 
 ```python
 print(num2deg(36230, 22151, 16)) # X, Y
-print(num2deg(36231, 22150, 16)) # X+1, Y-1 (I don't know why there have to be "-1")
+print(num2deg(36231, 22152, 16)) # X+1, Y+1
 ```
 
 Output:
 
 ```python
-(50.264765411875544, 19.017333984375)
-(50.26827673727529, 19.0228271484375)
+(50.264765411875544, 19.017333984375) # Lat_max (Y), Lon_min (X)
+(50.26125382758471, 19.0228271484375) # Lat_min (Y+1), Lon_max (X+1)
 ```
+## How to download stops from the OSM for specific tiles?
 
-## How to download stops from the OSM for specific tile?
-
-When we have coordinates of the left upper and bottom right corner, we are able to use Overpass API to get objects situated in the specific area.
+When we have coordinates of the left upper and bottom right corner, we are able to use Overpass API to get objects situated in the specific area. **Remember that latitude and Y-axis are in revert direction.**
 
 To check the selected stops in this tile go to the https://overpass-turbo.eu/ page and insert following query:
 
 ```
-node(50.264765411875544, 19.017333984375, 50.26827673727529, 19.0228271484375)["public_transport"="stop_position"];
+node(50.26125382758471, 19.017333984375, 50.264765411875544, 19.0228271484375)["public_transport"="stop_position"];
+out meta;
+```
+
+Remember that bounding box in Overpass is constructed as follow: 
+
+```
+node(Lat_min (Y+1), Lon_min (X), Lat_max (Y), Lon_max (X+1))["public_transport"="stop_position"];
 out meta;
 ```
 
 You should be able to see all stops in the selected tile.
 More about Overpass API can be found at [this](https://wiki.openstreetmap.org/wiki/Overpass_API/Language_Guide) link.
 
-We can see on this image that we can find the size of the tile by substracting GPS coordinates.
+We can see on this image that we were able to find our stops.
 
 # Links
 
