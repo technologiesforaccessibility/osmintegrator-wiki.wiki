@@ -15,7 +15,7 @@ We strongly advise reading `Basic information` and `Definition` section before r
 
 # Architecture
 
-* [[Credentials]]
+* [[Permissions and Roles]]
 * [[Saving changes]]
 * [[Components]]
 
