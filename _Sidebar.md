@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Documentation]]
   * Architecture
-    * [[Credentials]]
+    * [[Permissions and Roles]]
     * [[Saving changes]]
   * Flows
     * [[User Flow]]
