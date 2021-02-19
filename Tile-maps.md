@@ -23,7 +23,7 @@ Make sure that you understand the [[Basic knowledge]] before reading this articl
   * all stops from neighbouring elements are loaded too
   * editor is able to make a connection between GTFS and OSM stop from neighbouring tile only when one of the stops belongs to a central tile (the tile opened by editor)
 
-<img width="500" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/106803238-47a9b880-6664-11eb-9fcb-379e799e62a6.png">
+<img width="500" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/108540439-7b7e1280-72e1-11eb-9720-3d3b78a8675d.png">
 
 ## How to assign GTFS stops to tiles
 
