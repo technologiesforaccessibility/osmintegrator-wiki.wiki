@@ -1,6 +1,6 @@
 # Introduction
 
-The process of dividing the world into the tails has been described in this chapter. This is a conceptual phase so it's highly possible that it'll be modified in the future.
+The process of dividing the world into the tails has been described in this chapter.
 
 Make sure that you understand the [[Basic knowledge]] before reading this article.
 
@@ -8,12 +8,12 @@ Make sure that you understand the [[Basic knowledge]] before reading this articl
 
 ## User interface
 
-* The map is split to tails
+* The map is split into tails
 * Each tile contains `X` and `Y` coordinates
 * Each tile contains `Lat` and `Lon` coordinates of the left upper corner
 * Each tile contains `With` and `Length` properties
 * Each tile has its size and covers the specified area
-* Each tile has information how many GTFS (ZTM) and OSM stops belongs to that tile
+* Each tile has information on how many GTFS (ZTM) and OSM stops belongs to that tile
 * (optional) There is information, how many editors are assigned to the tile (green icon and number)
 
 <img width="570" src="https://user-images.githubusercontent.com/8320198/107819115-ee830880-6d78-11eb-9a4e-b3c8624a389b.png">
