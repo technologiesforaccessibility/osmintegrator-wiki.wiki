@@ -2,44 +2,74 @@
 
 Credentials have been split into the roles and have been described below.
 
-# Credentials
+# Roles
 
 ## Everyone (Anonymous)
 
-* (later) register a new account
-* login to the application
-* reset password
+It's a user who hasn't an account in our system.
+Anonymous user is able to:
+
+* Register a new account
+* Login to the application
+* Reset password
 
 ## User
 
-* change the email address
-* change password
-* (optional) change user name
+It's authenticated (logged in) user. Logged in user is able to:
+
+* Change the email address
+* Change password
+* (optional) Change user name
+
+The `User` role doesn't require any additional role assigned to the backend API. Every registered user has a `User` role by default.
+Read more about the `User` role on [[User Flow]] page.
 
 ## Editor
 
-* choose an area to edit
-* add and remove the connection between OSM and GTFS stop
-* look at the stop and connection details
-* add a comment to stop or connection
-* (optional) add, remove and modify OSM and GTFS stop including properties and position
+It's a user who can perform the editor's actions like connect stops, insert comments, etc. The editor is able to:
 
-Read more about `editor` role on [[Editor Flow]] page.
+* Choose an area to edit
+* Add and remove the connection between OSM and GTFS stop
+* Look at the stop and connection details
+* Add a comment to stop or connection
+* (optional) Add, remove, and modify OSM and GTFS stop including properties and position
+
+Read more about the `Editor` role on [[Editor Flow]] page.
 
 ## Supervisor
 
-* map editor
-  * approve stop or connection modifications on every area
-  * assign an area to the user
-  * push verified data to the OSM server
-* users management
-  * add or remove user
+The supervisor is able to:
+
+* verify editor's changes by approving stop and connection modifications on every area
+* assign an area to the editor
+* push verified data to the OSM server
+
+Read more about the `Supervisor` role on [[Supervisor Flow]] page.
 
 ## Coordinator
 
-* users management
-  * add supervisor to region
+The coordinator is able to:
+
+* add or remove users with the `Supervisor` role
+* add or remove users with the `Editor` role
+
+Read more about the `Coordinator` role on [[Coordinator Flow]] page.
 
 ## Uploader
 
-* the uploader is able to upload public transport file to the server.
+* the uploader is able to upload a public transport file to the server.
+
+Read more about the `Uploader` role on [[Uploader Flow]] page.
+
+## Admin
+
+It's a superuser that has the widest range of permissions in the `OsmIntegrator` application:
+
+* assign `Editor`, `Supervisor`, `Coordinator` and `Uploadedr` role as well as `Admin`
+* has access to all of the API parts of the system
+
+# Roles assignment
+
+| Role | Can assign `Editor` | Can assign `Supervisor` | Can assign `Coordinator` | Can assign `Uploader` | Can assign `Admin` |
+| --- | --- | --- | --- | --- | --- |
+| User | No | No | No | No | No |
