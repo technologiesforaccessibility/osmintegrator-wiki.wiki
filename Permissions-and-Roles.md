@@ -50,8 +50,7 @@ Read more about the `Supervisor` role on [[Supervisor Flow]] page.
 
 The coordinator is able to:
 
-* add or remove users with the `Supervisor` role
-* add or remove users with the `Editor` role
+* add or remove users with the `Editor`, `Supervisor` and `Coordinator` role
 
 Read more about the `Coordinator` role on [[Coordinator Flow]] page.
 
