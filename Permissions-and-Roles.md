@@ -83,7 +83,5 @@ This table contains information about permissions to roles assignment:
 | **Uploader** | ⛔️ | ⛔️ | ⛔️ | ⛔️ | ⛔️ |
 | **Admin** | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-## User interface
-
-Not all of the users have the possibility to assign some roles to other users. This table presents what roles chanigng options should be visible to which users:
+The above table also determines what options are visible after the user clicks on the `Roles Management` button in the user interface.
 
