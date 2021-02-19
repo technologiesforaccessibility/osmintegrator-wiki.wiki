@@ -40,9 +40,10 @@ Read more about the `Editor` role on [[Editor Flow]] page.
 
 The supervisor is able to:
 
-* verify editor's changes by approving stop and connection modifications on every area
-* assign an area to the editor
-* push verified data to the OSM server
+* Verify editor's changes by approving modified stops and connections on every area
+* Assign an area to the editor
+* Push verified data to the OSM server
+* Add or remove users with the `Editor` role
 
 Read more about the `Supervisor` role on [[Supervisor Flow]] page.
 
@@ -50,13 +51,13 @@ Read more about the `Supervisor` role on [[Supervisor Flow]] page.
 
 The coordinator is able to:
 
-* add or remove users with the `Editor`, `Supervisor` and `Coordinator` role
+* Add or remove users with the `Editor`, `Supervisor` and `Coordinator` role
 
 Read more about the `Coordinator` role on [[Coordinator Flow]] page.
 
 ## Uploader
 
-* the uploader is able to upload a public transport file to the server.
+* The uploader is able to upload a public transport file to the server.
 
 Read more about the `Uploader` role on [[Uploader Flow]] page.
 
