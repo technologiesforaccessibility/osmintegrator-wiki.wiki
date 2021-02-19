@@ -71,5 +71,5 @@ It's a superuser that has the widest range of permissions in the `OsmIntegrator`
 # Roles assignment
 
 | Role | Can assign `Editor` | Can assign `Supervisor` | Can assign `Coordinator` | Can assign `Uploader` | Can assign `Admin` |
-| --- | --- | --- | --- | --- | --- |
-| User | No | No | No | No | No |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **User** | No | No | No | No | No |
