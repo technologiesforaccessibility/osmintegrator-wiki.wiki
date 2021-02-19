@@ -4,7 +4,7 @@ Credentials have been split into the roles and have been described below.
 
 # Credentials
 
-## Everyone
+## Everyone (Anonymous)
 
 * (later) register a new account
 * login to the application
