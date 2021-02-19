@@ -34,8 +34,8 @@ URL: `/Roles/Elevate`
 
 URL: `/Roles/Area`
 
-* The supervisor is able to assign are to the user
-* The supervisor is able to remove are from the user
+* The supervisor is able to assign area to the user
+* The supervisor is able to remove area from the user
 
 ## (optional) Add user to the group
 
