@@ -1,6 +1,6 @@
 # Introduction
 
-Credentials have been split into the roles and have been described below.
+This chapter contains information about what is a specific role and who can assign it.
 
 # Roles
 
@@ -69,6 +69,8 @@ It's a superuser that has the widest range of permissions in the `OsmIntegrator`
 * has access to all of the API parts of the system
 
 # Roles assignment
+
+This table contains information about permissions to roles assignment:
 
 | Role | Can assign `Editor` | Can assign `Supervisor` | Can assign `Coordinator` | Can assign `Uploader` | Can assign `Admin` |
 | :--- | :---: | :---: | :---: | :---: | :---: |
