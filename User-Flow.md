@@ -28,7 +28,7 @@ Credentials: `Not required`
 * (optional) Register button redirects to `Register Page`
 * Forgot Password button redirects to `Forgot Password Page`
 
-## (optional) Register
+## Register
 
 URL: `/Account/Register`
 
@@ -87,16 +87,19 @@ Authorization: `Registered user`
 
 Credentials: `user`
 
-### (optional) Change the email section:
+### Change the email section:
+
 * Email field 
 * `Save button` - when an email is successfully validated and unique. The `Snack` with the following information will be presented "Confirm new email by receiving it"
 
 ### (optional) Change the password section:
+
 * Password field
 * Confirm password field
 * `Save button` - if passwords contain at least 8 characters and are the same the `Snack` will appear with the information "Password successfully changed`
 
 ### (optional) Change the username section:
+
 * `Username` field
 * `Save button` - if the username is proper and has a unique name it will be changed and `Snack` will be shown with the information "Username properly changed"
 
