@@ -70,8 +70,6 @@ It's a superuser that has the widest range of permissions in the `OsmIntegrator`
 
 # Roles assignment
 
-## Permissions
-
 This table contains information about permissions to roles assignment:
 
 | Role | Can assign `Editor` | Can assign `Supervisor` | Can assign `Coordinator` | Can assign `Uploader` | Can assign `Admin` |
