@@ -31,7 +31,7 @@ It's a user who can perform the editor's actions like connect stops, insert comm
 * Choose an area to edit
 * Add and remove the connection between OSM and GTFS stop
 * Look at the stop and connection details
-* Add a comment to stop or connection
+* Place comment on the map
 * (optional) Add, remove, and modify OSM and GTFS stop including properties and position
 
 Read more about the `Editor` role on [[Editor Flow]] page.
