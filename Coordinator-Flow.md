@@ -12,4 +12,4 @@ All operations requires [supervisor](https://github.com/technologiesforaccessibi
 
 URL: `/Roles/`
 
-* The coordinator is able to elevate [user](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#user) or [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor) to the [supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) role
+* The coordinator is able to elevate [user](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#user) role to [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor), [supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor), [coordinator](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#coordinator) or [uploader](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#uploader).
