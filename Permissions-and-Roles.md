@@ -74,7 +74,7 @@ It's a superuser that has the widest range of permissions in the `OsmIntegrator`
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **User** | No | No | No | No | No |
 | **Editor** | No | No | No | No | No |
-| **Supervisor** | Yes | No | No | No | No |
-| **Coordinator** | Yes | Yes | No | No | No |
+| **Supervisor** | `Yes` | No | No | No | No |
+| **Coordinator** | `Yes` | `Yes` | `Yes` | No | No |
 | **Uploader** | No | No | No | No | No |
-| **Admin** | Yes | Yes | Yes | Yes | Yes |
+| **Admin** | `Yes` | `Yes` | `Yes` | `Yes` | `Yes` |
