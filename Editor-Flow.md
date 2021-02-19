@@ -1,6 +1,7 @@
 # Editor Flow
 
-The editor flow is allowed for users with [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor) role activated.
+The editor flow is allowed for users with [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor) role activated. 
+> :warning: **Make sure that you understood how does the [[Tile maps]] works before reading this artice.
 
 ## Pick area view
 
