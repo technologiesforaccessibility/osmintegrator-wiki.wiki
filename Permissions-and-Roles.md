@@ -77,7 +77,7 @@ This table contains information about permissions to roles assignment:
 | **User** | ⛔️ | ⛔️ | ⛔️ | ⛔️ | ⛔️ |
 | **Editor** | ⛔️ | ⛔️ | ⛔️ | ⛔️ | ⛔️ |
 | **Supervisor** | ✅ | ⛔️ | ⛔️ | ⛔️ | ⛔️ |
-| **Coordinator** | ✅ | ✅ | ✅ | ⛔️ | ⛔️ |
+| **Coordinator** | ✅ | ✅ | ⛔️ | ⛔️ | ⛔️ |
 | **Uploader** | ⛔️ | ⛔️ | ⛔️ | ⛔️ | ⛔️ |
 | **Admin** | ✅ | ✅ | ✅ | ✅ | ✅ |
 
