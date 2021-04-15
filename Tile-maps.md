@@ -23,7 +23,7 @@ Make sure that you understand the [[Basic knowledge]] before reading this articl
   * when the editor clicks on a tile there will be loaded stops from the selected tile and also surrounding stops. This mechanism was created to avoid the situation that the editor is not able to connect stops situated on neighbouring tiles because he is not able to open both tiles at once or has no permission to the nearest tile. The size of the margin is about 10% of the current tile width/height.
   * editor is able to make a connection between GTFS and OSM stop from inside and outside selected tile only when OSM stop belongs to a selected tile
 
-<img width="500" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/114819078-24fef300-9dbd-11eb-951e-afa2e42bbc39.png">
+<img width="800" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/114819078-24fef300-9dbd-11eb-951e-afa2e42bbc39.png">
 
 ## How to assign GTFS stops to tiles
 
