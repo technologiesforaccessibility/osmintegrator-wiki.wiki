@@ -21,9 +21,9 @@ Make sure that you understand the [[Basic knowledge]] before reading this articl
 1. [Supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) is able to assign a tile to the [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor) by using the map.
 1. Editor is able to open and edit a tile assigned to him by the supervisor:
   * when the editor clicks on a tile there will be loaded stops from the selected tile and also surrounding stops. This mechanism was created to avoid the situation that the editor is not able to connect stops situated on neighbouring tiles because he is not able to open both tiles at once or has no permission to the nearest tile. The size of the margin is about 10% of the current tile width/height.
-  * editor is able to make a connection between GTFS and OSM stop from inside and outside selected tile only when one of the stops belongs to a selected tile
+  * editor is able to make a connection between GTFS and OSM stop from inside and outside selected tile only when OSM stop belongs to a selected tile
 
-<img width="500" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/108540439-7b7e1280-72e1-11eb-9720-3d3b78a8675d.png">
+<img width="500" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/114819078-24fef300-9dbd-11eb-951e-afa2e42bbc39.png">
 
 ## How to assign GTFS stops to tiles
 
