@@ -40,4 +40,4 @@ Establishing a connection between two stops is possible when:
 ## Remove connection
 
 The connection can be removed when:
-1. There is a connection between two stops of different type eighter existing or imported
+1. There is a connection between two stops of different type either existing or imported
