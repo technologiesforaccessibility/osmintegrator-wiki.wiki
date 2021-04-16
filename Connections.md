@@ -5,9 +5,9 @@ The OsmIntegrator project is about adding additional information to Open Street 
 # Connection types
 
 There are two types of connection:
-1. Imported - these connections already exist in Open Streat Map system. The OSM stop has a tag with the name `ref` and filled with the existing GTFS stop identifier. The user is able to remove imported connections and connect previously related steps to other stops.
+1. Imported from OSM (`imported`) - these connections already exist in Open Streat Map system. The OSM stop has a tag with the name `ref` and filled with the existing GTFS stop identifier. The user is able to remove imported connections and connect previously related steps to other stops.
 [Here](https://www.openstreetmap.org/node/516535217) is an example of an imported connection - the `ref` tag is filled with an existing GTFS stop identifier.
-2. User connections - these connections are created by the user. The user is able to add and remove these connections before exporting them to the OSM map.
+2. User connections (`existing`) - these connections are created by the user. The user is able to add and remove these connections before exporting them to the OSM map.
 
 # Rules
 
@@ -34,10 +34,10 @@ Establishing a connection between two stops is possible when:
 1. Two stops are of different type
 2. OSM stop is located on the selected tile
 3. Any of the stops is not connected to another stop. The exception is a situation when the imported connection was removed by the user.
-4. There is no existing (added by user) connection between these stops
-5. There is no imported (imported from OSM) connection between these stops
+4. There is no existing connection between these stops
+5. There is no imported connection between these stops
 
 ## Remove connection
 
 The connection can be removed when:
-1. There is a connection between two stops of different type eighter existing (added by user) or imported (imported from OSM)
+1. There is a connection between two stops of different type eighter existing or imported
