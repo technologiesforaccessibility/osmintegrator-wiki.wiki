@@ -4,8 +4,17 @@ The OsmIntegrator project is about adding additional information to Open Street 
 
 # Connection types
 
-There are the following types of connection:
+There are two types of connection:
 1. Imported - these connections already exist in Open Streat Map system. The OSM stop has a tag with the name `ref` and filled with the existing GTFS stop identifier. The user is able to remove imported connections and connect previously related steps to other stops.
 [Here](https://www.openstreetmap.org/node/516535217) is an example of an imported connection - the `ref` tag is filled with an existing GTFS stop identifier.
-2. User connections - these connections need to be established by the user. The user is able to add and remove these connections before exporting them to the OSM map.
+2. User connections - these connections are created by the user. The user is able to add and remove these connections before exporting them to the OSM map.
+
+# Rules
+
+1. New connection needs to be established between two different types of stops: OSM and GTFS. There is no possibility to establish a connection between the same types of stops.
+2. If there is no imported connection between two stops with different types, the user is able to add and remove that connection.
+3. If there is an imported connection between two stops with different types, the user is able to remove that connection and connect disconnected stops with others.
+4. The connection connects two stops only. One stop cannot have more than one connection assigned.
+
+![Connections](https://user-images.githubusercontent.com/8320198/115047554-eb230f00-9ed8-11eb-887b-57a83a926fbe.png)
 
