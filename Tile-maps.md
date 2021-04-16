@@ -18,10 +18,12 @@ Make sure that you understand the [[Basic knowledge]] before reading this articl
 
 <img width="570" src="https://user-images.githubusercontent.com/8320198/107819115-ee830880-6d78-11eb-9a4e-b3c8624a389b.png">
 
+## Tiles and connection rules
+
 1. [Supervisor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#supervisor) is able to assign a tile to the [editor](https://github.com/technologiesforaccessibility/osmintegrator-wiki/wiki/Credentials#editor) by using the map.
-1. Editor is able to open and edit a tile assigned to him by the supervisor:
-  * when the editor clicks on a tile there will be loaded stops from the selected tile and also surrounding stops. This mechanism was created to avoid the situation that the editor is not able to connect stops situated on neighbouring tiles because he is not able to open both tiles at once or has no permission to the nearest tile. The size of the margin is about 10% of the current tile width/height.
-  * editor is able to make a connection between GTFS and OSM stop from inside and outside selected tile only when OSM stop belongs to a selected tile
+2. Editor is able to open and edit a tile assigned to him by the supervisor:
+    1. When the editor clicks on a tile there will be loaded stops from the selected tile and also surrounding stops. This mechanism was created to avoid the situation that the editor is not able to connect stops situated on neighboring tiles because he is not able to open both tiles at once or has no permission to the nearest tile. The size of the margin is about 10% of the current tile width/height.
+    2. Editor is able to make a connection between GTFS and OSM stop from inside and outside selected tile only when OSM stop belongs to a selected tile
 
 <img width="800" alt="Tiles concept" src="https://user-images.githubusercontent.com/8320198/114819521-e61d6d00-9dbd-11eb-93fc-92dfb1ba1b0f.png">
 
@@ -169,14 +171,14 @@ Output:
 
 When we have coordinates of the left upper and bottom right corner, we are able to use Overpass API to get objects situated in the specific area. **Remember that latitude and Y-axis are in revert direction.**
 
-To check the selected stops in this tile go to the https://overpass-turbo.eu/ page and insert following query:
+To check the selected stops in this tile go to the https://overpass-turbo.eu/ page and insert the following query:
 
 ```
 node(50.26125382758471, 19.017333984375, 50.264765411875544, 19.0228271484375)["public_transport"="stop_position"];
 out meta;
 ```
 
-Remember that bounding box in Overpass is constructed as follow: 
+Remember that the bounding box in Overpass is constructed as follow: 
 
 ```
 node(Lat_min (Y+1), Lon_min (X), Lat_max (Y), Lon_max (X+1))["public_transport"="stop_position"];
