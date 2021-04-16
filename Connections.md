@@ -25,3 +25,19 @@ There are two types of connection:
 1. The user is able to connect GTFS and OSM stops only when the OSM stop is located on the selected tile. It prevents making parallel connections on neighboring tiles by different users.
 
 Read more about connections on tiles on [[Tile maps]] page.
+
+# Validation tips
+
+## Add connection
+
+Establishing a connection between two stops is possible when:
+1. Two stops are of different type
+2. OSM stop is located on the selected tile
+3. Any of the stops is not connected to another stop. The exception is a situation when the imported connection was removed by the user.
+4. There is no existing (added by user) connection between these stops
+5. There is no imported (imported from OSM) connection between these stops
+
+## Remove connection
+
+The connection can be removed when:
+1. There is a connection between two stops of different type eighter existing (added by user) or imported (imported from OSM)
