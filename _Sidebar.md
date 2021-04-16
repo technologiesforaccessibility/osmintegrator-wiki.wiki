@@ -14,3 +14,4 @@
     * [[Tile maps]]
     * [[Overpass API]]
     * [[Upload to OSM]]
+    * [[Connections]]
