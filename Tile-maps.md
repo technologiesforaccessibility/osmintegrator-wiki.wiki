@@ -14,7 +14,7 @@ Make sure that you understand the [[Basic knowledge]] before reading this articl
 * Each tile contains `With` and `Length` properties
 * Each tile has its size and covers the specified area
 * Each tile has information on how many GTFS (ZTM) and OSM stops belong to that tile
-* (optional) There is information, how many editors are assigned to the tile (green icon and number)
+* ~~There is information, how many editors are assigned to the tile (green icon and number)~~ Each tile can have only one editor assigned. There is no possibility that more than one editor can edit a tile at the same time.
 
 <img width="570" src="https://user-images.githubusercontent.com/8320198/107819115-ee830880-6d78-11eb-9a4e-b3c8624a389b.png">
 
