@@ -29,6 +29,7 @@ Before all features will be implemented the term `Manually` was used to point to
 - Import from `GTFS` and `OSM` is performed manually
 - Export to `OSM` is performed manually
 - The database is prepared for Editor's changes and also imports from GTFS and OSM
+- Application is in Polish language
 
 # Links
 
