@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Documentation]]
   * Architecture
+    * [[MVP Requirements]]
     * [[Permissions and Roles]]
     * [[Saving changes]]
   * Flows
