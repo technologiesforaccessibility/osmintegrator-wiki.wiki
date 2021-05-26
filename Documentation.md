@@ -18,6 +18,7 @@ We strongly advise reading `Basic information` and `Definition` section before r
 * [[Home]]
 * [[Documentation]]
   * Architecture
+    * [[MVP Requirements]]
     * [[Permissions and Roles]]
     * [[Saving changes]]
   * Flows
