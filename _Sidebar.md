@@ -14,6 +14,7 @@
     * [[Basic knowledge]]
     * [[Tile maps]]
     * [[OSM data format]]
+    * [[GTFS data format]]
     * [[Overpass API]]
     * [[Upload to OSM]]
     * [[Connections]]
