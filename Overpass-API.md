@@ -15,7 +15,7 @@ Please note that your map should be located at the Katowice center. You can find
 
 Then click on the `Data` tab in the right upper corner. The example data will be displayed.
 
-Read more about [[OSM Data format]].
+Read more about [[OSM data format]].
 
 # Links
 
