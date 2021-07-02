@@ -23,6 +23,7 @@ Before all features will be implemented the term `Manually` was used to point to
 
 - `Supervisor` is able to display all tiles with assigned users
 - `Supervisor` is able to assign and remove users to specific tiles
+- `Supervisor` is able to verify `Editor's` work
 
 ### System
 
