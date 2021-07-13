@@ -83,3 +83,14 @@ This table contains information about permissions to roles assignment:
 
 The above table also determines what options are visible after the user clicks on the `Roles Management` button in the user interface.
 
+# User interface visibility
+
+Each role can see different parts of the user interface. The below table presents what can be seen by which user:
+
+| Role | `User` | `Editor` | `Supervisor` |
+| :--- | :---: | :---: | :---: |
+| **Logout button** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Profile button (change email and password)** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Logout button** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+
