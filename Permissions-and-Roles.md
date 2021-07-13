@@ -89,8 +89,24 @@ Each role can see different parts of the user interface. The below table present
 
 | Role | `User` | `Editor` | `Supervisor` |
 | :--- | :---: | :---: | :---: |
-| **Logout button** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Profile button (change email and password)** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Logout button** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Logout button** | ✅ | ✅ | ✅ |
+| **Profile button (1) ** | ✅ | ✅ | ✅ |
+| **Logout button** | ✅ | ✅ | ✅ |
+| **Managment dashboard button** | ⛔️ | ⛔️  | ✅ |
+| **Tiles (2) ** | ⛔️ | ✅ | ✅ |
+| **View stops button (3) ** | ⛔️ | ✅ | ✅ |
+| **Connections button (3) ** | ⛔️ | ✅ | ✅ |
+| **Add note button (3)** | ⛔️ | ✅ | ✅ |
+| **Approve button (3)** | ⛔️ | ⛔️  | ✅ |
+| **Back to all tiles view button (3)** | ⛔️ | ✅ | ✅ |
+| **Work finished button (3)** | ⛔️ | ✅ | ✅ |
+| **Contact button. (4)** | ✅ | ✅ | ✅ |
 
+
+Note
+
+1. `Profile button` gives access to changing password and email
+2. `Tiles` are displayed the same way for `Supervisor` and `Editor`. It's the same method but according to the privileges returns different tiles.
+3. All options marked with the number `3` will be displayed after the user clicks on a specific tile.
+4. `Contact button` redirects to google docs contact form
 
