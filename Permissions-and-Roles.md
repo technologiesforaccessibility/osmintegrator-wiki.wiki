@@ -90,12 +90,12 @@ Each role can see different parts of the user interface. The below table present
 | Role | `User` | `Editor` | `Supervisor` |
 | :--- | :---: | :---: | :---: |
 | **Logout button** | ✅ | ✅ | ✅ |
-| **Profile button (1) ** | ✅ | ✅ | ✅ |
+| **Profile button (1)** | ✅ | ✅ | ✅ |
 | **Logout button** | ✅ | ✅ | ✅ |
 | **Managment dashboard button** | ⛔️ | ⛔️  | ✅ |
-| **Tiles (2) ** | ⛔️ | ✅ | ✅ |
-| **View stops button (3) ** | ⛔️ | ✅ | ✅ |
-| **Connections button (3) ** | ⛔️ | ✅ | ✅ |
+| **Tiles (2)** | ⛔️ | ✅ | ✅ |
+| **View stops button (3)** | ⛔️ | ✅ | ✅ |
+| **Connections button (3)** | ⛔️ | ✅ | ✅ |
 | **Add note button (3)** | ⛔️ | ✅ | ✅ |
 | **Approve button (3)** | ⛔️ | ⛔️  | ✅ |
 | **Back to all tiles view button (3)** | ⛔️ | ✅ | ✅ |
