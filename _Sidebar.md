@@ -19,4 +19,4 @@
     * [[Upload to OSM]]
     * [[Connections]]
   * Deployment
-    * [[[WIP] Deployment]]
+    * [[WIP Deployment]]
