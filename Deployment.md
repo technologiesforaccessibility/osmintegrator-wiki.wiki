@@ -41,24 +41,38 @@ At this moment no fancy features are included here. Simply use `npm run build`. 
 
 # The build:
 
-`cd /opt/osmintegrator/osmintegrator-frontend`\n\r
+`cd /opt/osmintegrator/osmintegrator-frontend`
+
 `git pull`
+
 `nano package.json `
+
 lets set proxy value to "proxy": "https://osmintegrator.eu"
 `update packages if required`
+
 `npm update `
+
 `npm run build`
 
 `cd /opt/osmintegrator/osmintegrator-backend`
+
 `git pull`
+
 `cp -rf ../osmintegrator-frontend/build/ ./build`
+
 `docker-compose build`
+
+### For the every time except first:
+
 `docker-compose up -d`
+
 
 ### For the first time:
 
 `docker-compose up -d` (nginx and cert bot will fail but we need app and db to be running)
+
 `bash init-letsencrypt.sh` this will guide you 
+
 `docker-compose up -d` (this will rerun nginx and certbot with renewal functionality)
 
 
