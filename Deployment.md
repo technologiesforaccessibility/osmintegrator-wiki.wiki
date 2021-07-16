@@ -40,6 +40,7 @@ At this moment no fancy features are included here. Simply use `npm run build`. 
 - committed code reflects docker-compose structure. in case something is changed: volumes/service names, the code has to be adjusted 
 
 # The build:
+ssh to the server
 
 `cd /opt/osmintegrator/osmintegrator-frontend`
 
@@ -71,7 +72,7 @@ lets set proxy value to "proxy": "https://osmintegrator.eu"
 
 `docker-compose up -d` (nginx and cert bot will fail but we need app and db to be running)
 
-`bash init-letsencrypt.sh` this will guide you 
+`bash init-letsencrypt.sh` this will guide you to generate the cert 
 
 `docker-compose up -d` (this will rerun nginx and certbot with renewal functionality)
 
