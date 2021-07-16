@@ -41,7 +41,7 @@ At this moment no fancy features are included here. Simply use `npm run build`. 
 
 # The build:
 
-`cd /opt/osmintegrator/osmintegrator-frontend`
+`cd /opt/osmintegrator/osmintegrator-frontend`\n\r
 `git pull`
 `nano package.json `
 lets set proxy value to "proxy": "https://osmintegrator.eu"
