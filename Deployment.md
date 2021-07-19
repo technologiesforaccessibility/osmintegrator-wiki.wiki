@@ -72,7 +72,7 @@ lets set proxy value to "proxy": "https://osmintegrator.eu"
 
 `docker-compose up -d db app` (nginx and cert bot will fail but we need app and db to be running)
 
-`bash init-letsencrypt.sh` this will guide you to generate the cert 
+`bash init-letsencrypt.sh` this will guide you to generate the cert (this file contains some internal variables. those should be adjusted in case of first use on new server)
 
 `docker-compose restart` (this will rerun nginx and certbot with renewal functionality)
 
