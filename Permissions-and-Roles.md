@@ -93,18 +93,18 @@ The above table also determines what options are visible when the user clicks on
 | :--- | :---: | :---: | :---: |
 | **Logout button** | ✅ | ✅ | ✅ |
 | **Profile button** | ✅ | ✅ | ✅ |
-| **Logout button** | ✅ | ✅ | ✅ |
+| **Contact button** | ✅ | ✅ | ✅ |
 | **Assigned tiles** | ⛔️ | ✅ | ⛔️ |
 | **All tiles** | ⛔️ | ⛔️ | ✅ |
 
 ## Profile page
 
-| Role | `User` | `Editor` | `Supervisor` |
-| :--- | :---: | :---: | :---: |
-| **Change passowrd** | ✅ | ✅ | ✅ |
-| **Change uername** | ✅ | ✅ | ✅ |
-| **Change email** | ✅ | ✅ | ✅ |
-| **Assinged roles** | ✅ | ✅ | ✅ |
+| Role | `User` | `Editor` | `Supervisor` | `Comment` |
+| :--- | :---: | :---: | :---: | :---: |
+| **Change passowrd** | ✅ | ✅ | ✅ | |
+| **Change uername** | ✅ | ✅ | ✅ | |
+| **Change email** | ✅ | ✅ | ✅ | |
+| **Assinged roles** | ✅ | ✅ | ✅ | |
 
 Each role can see different parts of the user interface. The below table presents what can be seen by which user:
 
@@ -112,7 +112,6 @@ Each role can see different parts of the user interface. The below table present
 | :--- | :---: | :---: | :---: |
 | **Logout button** | ✅ | ✅ | ✅ |
 | **Profile button (1)** | ✅ | ✅ | ✅ |
-| **Logout button** | ✅ | ✅ | ✅ |
 | **Managment dashboard button** | ⛔️ | ⛔️  | ✅ |
 | **Tiles (2)** | ⛔️ | ✅ | ✅ |
 | **View stops button (3)** | ⛔️ | ✅ | ✅ |
