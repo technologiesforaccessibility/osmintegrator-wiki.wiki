@@ -101,10 +101,10 @@ The above table also determines what options are visible when the user clicks on
 
 | Role | `User` | `Editor` | `Supervisor` | `Comment` |
 | :--- | :---: | :---: | :---: | :---: |
-| **Change passowrd** | ✅ | ✅ | ✅ | |
-| **Change uername** | ✅ | ✅ | ✅ | |
-| **Change email** | ✅ | ✅ | ✅ | |
-| **Assinged roles** | ✅ | ✅ | ✅ | |
+| **Change passowrd** | ✅ | ✅ | ✅ | Not included in MVP-L1 |
+| **Change uername** | ✅ | ✅ | ✅ | Not included in MVP-L1 |
+| **Change email** | ✅ | ✅ | ✅ | Not included in MVP-L1 |
+| **Assinged roles** | ✅ | ✅ | ✅ | Not included in MVP-L1 |
 
 Each role can see different parts of the user interface. The below table presents what can be seen by which user:
 
