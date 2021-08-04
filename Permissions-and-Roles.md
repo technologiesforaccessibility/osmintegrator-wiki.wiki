@@ -10,16 +10,17 @@ It's a user who hasn't an account in our system.
 Anonymous user is able to:
 
 * Register a new account
-* Login to the application
+* Log in to the application
 * Reset password
 
 ## User
 
-It's authenticated (logged in) user. Logged in user is able to:
+It's an authenticated (logged in) user. Logged in user is able to:
 
-* Change the email address
-* Change password
-* (optional) Change user name
+* (not included in MVP-L1) Change the email address
+* (not included in MVP-L1) Change password
+* (not included in MVP-L1) Change user name
+* (not included in MVP-L1) See assigned roles
 
 The `User` role doesn't require any additional role assigned to the backend API. Every registered user has a `User` role by default.
 Read more about the `User` role on [[User Flow]] page.
@@ -28,11 +29,12 @@ Read more about the `User` role on [[User Flow]] page.
 
 It's a user who can perform the editor's actions like connect stops, insert comments, etc. The editor is able to:
 
-* Choose an area to edit
+* See assigned tiles and choose a tile to edit
+* Inform Supervisors that work on the particular tile has been finished
 * Add and remove the connection between OSM and GTFS stop
+* Add, edit and remove a note
 * Look at the stop and connection details
-* Place comment on the map
-* (optional) Add, remove, and modify OSM and GTFS stop including properties and position
+* (not included in MVP-L1) Add, remove, and modify OSM and GTFS stop including properties and position
 
 Read more about the `Editor` role on [[Editor Flow]] page.
 
@@ -40,28 +42,28 @@ Read more about the `Editor` role on [[Editor Flow]] page.
 
 The supervisor is able to:
 
-* Verify editor's changes by approving modified stops and connections on every area
-* Assign an area to the editor
-* Push verified data to the OSM server
-* Add or remove users with the `Editor` role
+* Verify editor's changes by approving connections on all of the tiles
+* Add and remove editor to the tile
+* Add or remove the `Editor` role to the user
 
 Read more about the `Supervisor` role on [[Supervisor Flow]] page.
 
-## Coordinator
+## (not included in MVP-L1) Coordinator
 
 The coordinator is able to:
 
-* Add or remove users with the `Editor`, `Supervisor` and `Coordinator` role
+* Add or remove `Editor` and `Supervisor` roles
+* Push modified data from a particular tile to the OSM server
 
 Read more about the `Coordinator` role on [[Coordinator Flow]] page.
 
-## Uploader
+## (not included in MVP-L1) Uploader
 
-* The uploader is able to upload a public transport file to the server.
+* The uploader is able to upload a GTFS public transport file to the server.
 
 Read more about the `Uploader` role on [[Uploader Flow]] page.
 
-## Admin
+## (not included in MVP-L1) Admin
 
 It's a superuser that has the widest range of permissions in the `OsmIntegrator` application:
 
@@ -81,7 +83,7 @@ This table contains information about permissions to roles assignment:
 | **Uploader** | ⛔️ | ⛔️ | ⛔️ | ⛔️ | ⛔️ |
 | **Admin** | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-The above table also determines what options are visible after the user clicks on the `Roles Management` button in the user interface.
+The above table also determines what options are visible when the user clicks on the `Roles Management` button in the user interface.
 
 # User interface visibility
 
