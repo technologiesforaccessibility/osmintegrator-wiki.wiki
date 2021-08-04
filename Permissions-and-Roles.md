@@ -91,14 +91,16 @@ The above table also determines what options are visible when the user clicks on
 
 | Role | `User` | `Editor` | `Supervisor` | `Comment` |
 | :--- | :---: | :---: | :---: | :---: |
+| **Home button** | ✅ | ✅ | ✅ | |
 | **Logout button** | ✅ | ✅ | ✅ | |
+| **Change language** | ✅ | ✅ | ✅ | |
 | **Profile button** | ✅ | ✅ | ✅ | |
 | **Contact button** | ✅ | ✅ | ✅ | |
 | **Management dashboard button** | ⛔️ | ⛔️ | ✅ | |
 | **Assigned tiles** | ⛔️ | ✅ | ⛔️ | |
 | **All tiles** | ⛔️ | ⛔️ | ✅ | |
 
-## Profile page
+### Profile page
 
 | Role | `User` | `Editor` | `Supervisor` | `Comment` |
 | :--- | :---: | :---: | :---: | :---: |
@@ -109,33 +111,68 @@ The above table also determines what options are visible when the user clicks on
 
 ## Edit tile mode
 
+| Role | `User` | `Editor` | `Supervisor` | `Comment` |
+| :--- | :---: | :---: | :---: | :---: |
+| **View stops button** | ⛔️ | ✅ | ✅ | |
+| **Connections button** | ⛔️ | ✅ | ✅ | |
+| **Note button** | ⛔️ | ✅ | ✅ | |
+| **Approve connection button** | ⛔️ | ⛔️ | ✅ | |
+| **Back to tile view mode** | ⛔️ | ⛔️ | ✅ | |
+
 ### View stops
 
 | Role | `User` | `Editor` | `Supervisor` | `Comment` |
 | :--- | :---: | :---: | :---: | :---: |
 | **Property grid when clicks on stop** | ⛔️ | ✅ | ✅ | |
 
-Each role can see different parts of the user interface. The below table presents what can be seen by which user:
+### Connections
 
-| Role | `User` | `Editor` | `Supervisor` |
-| :--- | :---: | :---: | :---: |
-| **Logout button** | ✅ | ✅ | ✅ |
-| **Profile button (1)** | ✅ | ✅ | ✅ |
-| **Managment dashboard button** | ⛔️ | ⛔️  | ✅ |
-| **Tiles (2)** | ⛔️ | ✅ | ✅ |
-| **View stops button (3)** | ⛔️ | ✅ | ✅ |
-| **Connections button (3)** | ⛔️ | ✅ | ✅ |
-| **Add note button (3)** | ⛔️ | ✅ | ✅ |
-| **Approve button (3)** | ⛔️ | ⛔️  | ✅ |
-| **Back to all tiles view button (3)** | ⛔️ | ✅ | ✅ |
-| **Work finished button (3)** | ⛔️ | ✅ | ✅ |
-| **Contact button. (4)** | ✅ | ✅ | ✅ |
+| Role | `User` | `Editor` | `Supervisor` | `Comment` |
+| :--- | :---: | :---: | :---: | :---: |
+| **View connections** | ⛔️ | ✅ | ✅ | |
+| **Add connection** | ⛔️ | ✅ | ✅ | |
+| **Remove connection** | ⛔️ | ✅ | ✅ | |
 
+### Note
 
-Note
+| Role | `User` | `Editor` | `Supervisor` | `Comment` |
+| :--- | :---: | :---: | :---: | :---: |
+| **Add note** | ⛔️ | ✅ | ✅ | |
+| **Remove note** | ⛔️ | ✅ | ✅ | |
+| **Edit note** | ⛔️ | ✅ | ✅ | Not included in MVP-L1 |
+| **Approve note** | ⛔️ | ⛔️ | ✅ | |
+| **Reject note** | ⛔️ | ⛔️ | ✅ | |
 
-1. `Profile button` gives access to changing password and email
-2. `Tiles` are displayed the same way for `Supervisor` and `Editor`. It's the same method but according to the privileges returns different tiles.
-3. All options marked with the number `3` will be displayed after the user clicks on a specific tile.
-4. `Contact button` redirects to google docs contact form
+### Approve
 
+| Role | `User` | `Editor` | `Supervisor` | `Comment` |
+| :--- | :---: | :---: | :---: | :---: |
+| **Approve connection** | ⛔️ | ⛔️ | ✅ | |
+| **Remove approved connection** | ⛔️ | ⛔️ | ✅ | Not included in MVP-L1 |
+| **Unapprove connection** | ⛔️ | ⛔️ | ✅ | |
+
+## Management dashboard
+
+| Role | `User` | `Editor` | `Supervisor` | `Comment` |
+| :--- | :---: | :---: | :---: | :---: |
+| **Assign user to tile panel** | ⛔️ | ⛔️ | ✅ | |
+| **Assign role panel** | ⛔️ | ⛔️ | ✅ | |
+
+### Assign user to tile
+
+| Role | `User` | `Editor` | `Supervisor` | `Comment` |
+| :--- | :---: | :---: | :---: | :---: |
+| **Not assigned tiles** | ⛔️ | ⛔️ | ✅ | |
+| **Assigned tiles** | ⛔️ | ⛔️ | ✅ | |
+| **Selected tiles** | ⛔️ | ⛔️ | ✅ | |
+| **User assigned to tile** | ⛔️ | ⛔️ | ✅ | |
+| **Add user to tile** | ⛔️ | ⛔️ | ✅ | |
+| **Remove user from tile** | ⛔️ | ⛔️ | ✅ | |
+
+### Roles management
+
+| Role | `User` | `Editor` | `Supervisor` | `Comment` |
+| :--- | :---: | :---: | :---: | :---: |
+| **Display roles for the user** | ⛔️ | ⛔️ | ✅ | |
+| **Assign roles for the user** | ⛔️ | ⛔️ | ✅ | |
+| **Remove roles from the user** | ⛔️ | ⛔️ | ✅ | |
