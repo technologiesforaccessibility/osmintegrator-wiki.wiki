@@ -148,8 +148,8 @@ The above table also determines what options are visible when the user clicks on
 | Role | `User` | `Editor` | `Supervisor` | `Comment` |
 | :--- | :---: | :---: | :---: | :---: |
 | **Approve connection** | ⛔️ | ⛔️ | ✅ | |
-| **Remove approved connection** | ⛔️ | ⛔️ | ✅ | Not included in MVP-L1 |
-| **Unapprove connection** | ⛔️ | ⛔️ | ✅ | |
+| **Remove approved connection** | ⛔️ | ⛔️ | ✅ | |
+| **Unapprove connection** | ⛔️ | ⛔️ | ✅ | Not included in MVP-L1 |
 
 ## Management dashboard
 
