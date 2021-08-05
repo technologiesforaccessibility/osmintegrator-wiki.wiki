@@ -118,6 +118,7 @@ The above table also determines what options are visible when the user clicks on
 | **Note button** | ⛔️ | ✅ | ✅ | |
 | **Approve connection button** | ⛔️ | ⛔️ | ✅ | |
 | **Back to tile view mode** | ⛔️ | ⛔️ | ✅ | |
+| **Work Finished** | ⛔️ | ✅ | ✅ | |
 
 ### View stops
 
