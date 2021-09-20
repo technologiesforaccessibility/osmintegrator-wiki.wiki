@@ -59,7 +59,7 @@ lets set proxy value to "proxy": "https://osmintegrator.eu"
 
 `git pull`
 
-`cp -rf ../osmintegrator-frontend/build/ ./build`
+`cp -rf ../osmintegrator-frontend/build/ ./`
 
 `docker-compose build`
 
