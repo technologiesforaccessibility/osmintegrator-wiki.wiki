@@ -44,6 +44,8 @@ ssh to the server
 
 `cd /opt/osmintegrator/osmintegrator-frontend`
 
+Create `secrets.json` file according to [this](https://drive.google.com/drive/folders/1bbh2cCn90thwbdyrI55Zm_yrAaXmmPhB) tutorial (google drive permissions required).
+
 `git pull`
 
 `nano package.json `
