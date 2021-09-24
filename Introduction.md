@@ -16,4 +16,4 @@ lorem ipsum
 
 Link do strony wiki: [[Deployment]]
 
-[google](google.com)
+Zwykły link: [this](https://developers.google.com/maps/documentation/javascript/coordinates)
