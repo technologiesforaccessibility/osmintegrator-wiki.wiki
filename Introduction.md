@@ -15,3 +15,5 @@ lorem ipsum
 1. afasdfasdf
 
 Link do strony wiki: [[Deployment]]
+
+[google](google.com)
