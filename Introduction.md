@@ -13,3 +13,5 @@ lorem ipsum
 1. fasdfasdf
 1. sdfasdfasdf
 1. afasdfasdf
+
+Link do strony wiki: [[Deployment]]
