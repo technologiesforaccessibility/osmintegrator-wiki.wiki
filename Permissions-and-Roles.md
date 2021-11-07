@@ -20,9 +20,9 @@ It's an authenticated (logged in) user. Logged in user is able to:
 * (not included in MVP-L1) Change the email address
 * (not included in MVP-L1) Change password
 * (not included in MVP-L1) Change user name
-* (not included in MVP-L1) See assigned roles
+* See assigned roles
 
-The `User` role doesn't require any additional role assigned to the backend API. Every registered user has a `User` role by default.
+The `User` role doesn't require any additional role assigned to the backend API. Every registered user has an `Editor` role by default.
 Read more about the `User` role on [[User Flow]] page.
 
 ## Editor
