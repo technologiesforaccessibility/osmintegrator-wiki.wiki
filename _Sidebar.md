@@ -5,6 +5,7 @@
     * [[Permissions and Roles]]
     * [[Saving changes]]
     * [[API Versioning]]
+    * [[Connection status]]
   * Flows
     * [[User Flow]]
     * [[Editor Flow]]
